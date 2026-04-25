@@ -1,0 +1,22 @@
+{
+  "name": "\u0413\u043e\u0432\u043e\u0440\u0438\u0442 \u041c\u043e\u0441\u043a\u0432\u0430 - \u0420\u0430\u0434\u0438\u043e",
+  "short_name": "\u0413\u043e\u0432\u043e\u0440\u0438\u0442 \u041c\u043e\u0441\u043a\u0432\u0430",
+  "description": "\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u0440\u0430\u0434\u0438\u043e \u043f\u043b\u0435\u0435\u0440",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
